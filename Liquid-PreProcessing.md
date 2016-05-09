@@ -2,4 +2,4 @@ By default (whether `features.liquid` is true or false in your `_config.yml` und
 
 ## Enabling PreProcessing for ***all*** files.
 
-When `features.liquid` is set to true, we will process ***ALL*** files through Liquid, regardless of whether they have the ".liquid" extension. Use this at your own risk because it will interfere with things like HandleBars, which could be a big problem and will end up causing front-end errors for you.
+When `features.liquid` is set to true, we will process ***ALL*** files through Liquid, regardless of whether they have the ".liquid" extension. Use this at your own risk because it will interfere with things like HandleBars, which could be a big problem and will end up causing front-end errors.
