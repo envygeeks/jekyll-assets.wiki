@@ -11,7 +11,7 @@ assets:
 
 ## Changing the cache folder
 
-The cache folder is entirely configurable, if you wish to keep caching but change the name (or location -- as long as it's within Jekyll's root folder) you can do the following in your configuration file:
+The cache folder is configurable, if you wish to keep caching but change the name (or location -- as long as it's within Jekyll's root folder) you can do the following in your configuration file:
 
 ```yml
 assets:
