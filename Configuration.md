@@ -77,10 +77,6 @@ assets:
     automatic_img_alt : true
 ```
 
-## The Cache Folder
-
-By default Jekyll assets will cache your assets for you (into the `.asset-cache` folder.) If you plan to change the `cache` folder, please make sure to add that folder to your `exclude` list in Jekyll or you will generate over and over and over again, `.` folders are not ignored by default in Jekyll.
-
 ## Your Source Folders
 
 The listed resources in the example are all defaults. It should be noted that we append your sources instead of replace our resources with yours. So if you add `_assets/folder` then we will append that to our sources and both will work. ***NOTE: if you use our `_assets` base folder container as a base folder for your sprockets, we will not append our sources, we will only use that folder as the sole source (base folder.)***
